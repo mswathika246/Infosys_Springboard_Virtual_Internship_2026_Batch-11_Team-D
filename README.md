@@ -46,16 +46,6 @@ Interactive filters and visuals enable exploratory analysis and data-driven inte
 * **Cleaned Source Dataset**
   Preprocessed U.S. election dataset (1976–2022).
 
-* **Power Query Logic**
-  ETL transformations used for data cleaning, normalization, and validation.
-
-* **DAX Measure Repository**
-  Custom measures including:
-
-  * Weighted Vote Share %
-  * Seats Won by Party
-  * Participation trends
-  * Party and state aggregations
 
 ---
 
@@ -170,6 +160,5 @@ Media organizations and analysts are free to use, modify, and distribute the das
 
 * All data used is strictly for **educational and academic purposes**
 * Dataset Source: U.S. Election Data (1976–2022)
-* Dashboard follows the **three-second rule**: key insights are visible within three seconds
 * This project does **not** endorse or promote any political party or ideology
 
